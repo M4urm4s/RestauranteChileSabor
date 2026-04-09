@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context=".MainActivity"
+    tools:ignore="HardcodedText"
+    android:importantForAutofill="no">
+
+    <TextView
+        android:id="@+id/tvTitulo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Restaurante Chile Sabor"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textAlignment="center"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <ImageView
+        android:id="@+id/ivRestaurante"
+        android:layout_width="120dp"
+        android:layout_height="78dp"
+        android:src="@drawable/restaurante"
+        android:contentDescription="Logo restaurante"
+        android:scaleType="fitCenter"
+        app:layout_constraintTop_toBottomOf="@id/tvTitulo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="8dp" />
+
+    <!-- === SECCION PASTEL DE CHOCLO === -->
+    <ImageView
+        android:id="@+id/ivPastelChoclo"
+        android:layout_width="60dp"
+        android:layout_height="53dp"
+        android:src="@drawable/pastel_choclo"
+        android:contentDescription="Pastel de Choclo"
+        app:layout_constraintTop_toBottomOf="@id/ivRestaurante"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="16dp" />
+
+    <TextView
+        android:id="@+id/tvNombrePastel"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Pastel de Choclo - $12.000"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="@id/ivPastelChoclo"
+        app:layout_constraintStart_toEndOf="@id/ivPastelChoclo"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="12dp" />
+
+    <TextView
+        android:id="@+id/tvCantidadPastelLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cantidad:"
+        android:labelFor="@id/etCantidadPastel"
+        app:layout_constraintTop_toBottomOf="@id/tvNombrePastel"
+        app:layout_constraintStart_toEndOf="@id/ivPastelChoclo"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="4dp" />
+
+    <EditText
+        android:id="@+id/etCantidadPastel"
+        android:layout_width="60dp"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:inputType="number"
+        android:text="0"
+        android:textAlignment="center"
+        android:autofillHints="none"
+        app:layout_constraintTop_toTopOf="@id/tvCantidadPastelLabel"
+        app:layout_constraintStart_toEndOf="@id/tvCantidadPastelLabel"
+        android:layout_marginStart="8dp" />
+
+    <TextView
+        android:id="@+id/tvSubtotalPastel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Subtotal: $0"
+        android:textStyle="italic"
+        app:layout_constraintTop_toTopOf="@id/tvCantidadPastelLabel"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- === SECCION CAZUELA === -->
+    <ImageView
+        android:id="@+id/ivCazuela"
+        android:layout_width="60dp"
+        android:layout_height="44dp"
+        android:src="@drawable/cazuela"
+        android:contentDescription="Cazuela"
+        app:layout_constraintTop_toBottomOf="@id/ivPastelChoclo"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="16dp" />
+
+    <TextView
+        android:id="@+id/tvNombreCazuela"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Cazuela - $10.000"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="@id/ivCazuela"
+        app:layout_constraintStart_toEndOf="@id/ivCazuela"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="12dp" />
+
+    <TextView
+        android:id="@+id/tvCantidadCazuelaLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cantidad:"
+        android:labelFor="@id/etCantidadCazuela"
+        app:layout_constraintTop_toBottomOf="@id/tvNombreCazuela"
+        app:layout_constraintStart_toEndOf="@id/ivCazuela"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="4dp" />
+
+    <EditText
+        android:id="@+id/etCantidadCazuela"
+        android:layout_width="60dp"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:inputType="number"
+        android:text="0"
+        android:textAlignment="center"
+        android:autofillHints="none"
+        app:layout_constraintTop_toTopOf="@id/tvCantidadCazuelaLabel"
+        app:layout_constraintStart_toEndOf="@id/tvCantidadCazuelaLabel"
+        android:layout_marginStart="8dp" />
+
+    <TextView
+        android:id="@+id/tvSubtotalCazuela"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Subtotal: $0"
+        android:textStyle="italic"
+        app:layout_constraintTop_toTopOf="@id/tvCantidadCazuelaLabel"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- === SECCION TOTALES === -->
+    <androidx.appcompat.widget.SwitchCompat
+        android:id="@+id/swPropina"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Incluir propina (10%)"
+        app:layout_constraintTop_toBottomOf="@id/ivCazuela"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:id="@+id/tvSubtotalGeneral"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Subtotal: $0"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/swPropina"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp" />
+
+    <TextView
+        android:id="@+id/tvPropina"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Propina (10%): $0"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/tvSubtotalGeneral"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="8dp" />
+
+    <TextView
+        android:id="@+id/tvTotalFinal"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="TOTAL: $0"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#1B5E20"
+        app:layout_constraintTop_toBottomOf="@id/tvPropina"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
